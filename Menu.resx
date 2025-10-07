@@ -1,0 +1,368 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="info_label_menu.Text" xml:space="preserve">
+    <value>Здесь вы можете выбрать подходящие
+параметры для графика и графика функции.
+
+Если параметры не выбраны, то будут 
+использованы значения по умолчанию.
+
+Если параметры изменены, нужно подтвердить
+нажав на соотвествующую кнопку.</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="$this.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        /9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAMCAgMCAgMDAwMEAwMEBQgFBQQEBQoHBwYIDAoMDAsKCwsN
+        DhIQDQ4RDgsLEBYQERMUFRUVDA8XGBYUGBIUFRT/2wBDAQMEBAUEBQkFBQkUDQsNFBQUFBQUFBQUFBQU
+        FBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBT/wAARCACdASEDASIAAhEBAxEB/8QA
+        HwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIh
+        MUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVW
+        V1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXG
+        x8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQF
+        BgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAV
+        YnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOE
+        hYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq
+        8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDkn8r7TL/rPuN/6DTP3X2b/lp9+pv3v2ib91/A38C/3aZ+9+zf
+        6r+P+4tf1WfzYH7r7T/y0+4v/oNMTyvs3/LT76/+zVN+9+0/6qP7i/wL/dpieb9mm/31/gX/AGqABPK+
+        0w/6z+GmJ5X2ab/Wfw1Mnm/aYf8AgP8AAtMXzfs037r+7/AtADP3X7n/AFn+Waj91++/1n+Wp/7391+6
+        /wDHF/vNT/3v77/4hf71BZC/lfZv+Wn8VD+V9pm/1n8VPfzfs3+q/vfwL/s09/N+0zfuv738C0AQ/uvs
+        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
+</value>
+  </data>
+  <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAABAAEAICAAAAEAIACoEAAAFgAAACgAAAAgAAAAQAAAAAEAIAAAAAAAABAAAMMOAADDDgAAAAAAAAAA
+        AAD7cUP+/1gu//9YLv//WC7//1gu//9YLv//WC7//1gu//9YLv//WC7//1gu//9YLv//WC7//1gu//9Y
+        Lv//WC7//1gu//9YLv//WC7//1gu//9YLv//WC7//1gu//9YLv//WC7//1gu//9YLv//WC7//1gu//9Y
+        Lv//WC7/+3FE/v9YLv//WC7//1gu//9YLv//WC7//1gu//9YLv//WC7//1gu//9YLv//WC7//1gu//9Y
+        Lv//WC7//1gu//9YLv//WC7//1gu//9YLv//WC7//1gu//9YLv//WC7//1gu//9YLv//WC7//1gu//9Y
+        Lv//WC7//1gu//9YLv//WC7//1gu//9YLv/wq3T/7rN6/+6zev/us3r/7rN6/+6zev/us3r/7rN6/+6z
+        ev/us3r/7rN6/+6zev/us3r/7rN6/+6zev/us3r/7rN6/+6zev/us3r/7rN6/+6zev/us3r/7rN6/+6z
+        ev/us3r/7rN6/+6zev/wq3T//1gu//9YLv//WC7//1gu/++xef/tuYD/7bmA/+25gP/tuYD/7bmA/+25
+        gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25
+        gP/tuYD/7bmA/+25gP/tuYD/7bmA/++xef//WC7//1gu//9YLv//WC7/77F5/+25gP/tuYD/7bmA/+25
+        gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25
+        gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25gP/tuYD/77F5//9YLv//WC7//1gu//9YLv/vsXn/7bmA/+25
+        gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25
+        gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25gP/vsXn//1gu//9YLv//WC7//1gu/++x
+        ef/tuYD/7bmA/+25gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25
+        gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25gP/tuYD/7bmA/++xef//WC7//1gu//9Y
+        Lv//WC7/77F5/+25gP/4fE3/+3BC//eFVf/us3v/7bmA/+25gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25
+        gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25gP/tuYD/77F5//9Y
+        Lv//WC7//1gu//9YLv/vsXn/7bd+//5eM///WC7//1gu//1lOf/us3v/7bmA/+25gP/tuYD/7bmA/+25
+        gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25gP/tuYD/7bmA/+25
+        gP/vsXn//1gu//9YLv//WC7//1gu/++yef/tuYD/77B4//Kfav/8az7//1gu//aHVf/tuYD/7bmA/+25
+        gP/tuYD/7bmA//GibP/4gFD/+XhJ//Cqc//tuYD/7bmA/+25gP/tuYD/8aVv//l3SP/3glL/8aZw/+25
+        gP/tuYD/7bmA/++xef//WC7//1gu//9YLv//WC7//bqC//S9hP/tuYD/7bmA//Keaf//WC7/+nFD/+25
+        gP/tuYD/7bmA/+24f//4gFD//1gu//9YLv//WC7/9JFe/+25gP/tuYD/7bmA/+25gP/2iVf//1gu//9Y
+        Lv//WS7/9ohX/+25gP/tuYD/77F5//9YLv//WC7//1gu//9YLv//u4P//8SL//zCif/yu4P/8aNt//9Y
+        Lv/7bD//7bmA/+25gP/tuYD/9Y9c//9YLv//WjD/94JS//KcZ//tt3//7bmA/+25gP/tuYD/7bmA/+62
+        ff/zmmb/+H9P//9YL///WC7/85hk/+25gP/vsXn//1gu//9YLv//WC7//1gu//+7g///xIv//8SL///E
+        i//6qHP//1gu//tsP//tuYD/7bmA/+25f//9Yjb//1gu//OWYv/tuYD/7rR8//pzRf/6dEb/85Zj//Gh
+        bP/5eEn/+29B//Cpc//tuYD/9Y5b//9YLv/8aj3/7rqA//a2fv//WC7//1gu//9YLv//WC7//7uD///E
+        i///wor//5Jg//9/T///WC7//mI3//iHVv/wqnP/7693//9YLv/+XTP/7bl//+25gP/wq3T//1kv//9Y
+        Lv//WC7//1gu//9YLv//WC7/85hk/+25gP/vtH3//1gv//9ZL//+wYn//7uD//9YLv//WC7//1gu//9Y
+        Lv//u4P//8SL//+teP//WC7//1gu//9YLv//WC7//1gu//6DU//4sHr//1gu//1kOP/tuYD/7bmA/+25
+        gP/vrHX/9ZBd//9YLv//WC7/+YNS//Wrdf/4wIb//MKJ///Di///XTH//1gu//++hf//u4P//1gu//9Y
+        Lv//WC7//1gu//+7g///xIv//8OK//+aZ///hVT//1gu//9kOP//k2H//7iA//+0ff//WC7//2Y5///E
+        i//+xIr//cOJ//3Dif/9w4r//2A1//9YLv//t4D//8SL///Ei///xIv//8SL//9dMf//WC7//76F//+7
+        g///WC7//1gu//9YLv//WC7//7uD///Ei///xIv//8SL//+rdf//WC7//25B///Ei///xIv//7R9//9Y
+        Lv//Zjn//8SL///Ei///xIv//8SL///Ei///YDX//1gu//+3gP//xIv//8SL///Ei///xIv//10x//9Y
+        Lv//voX//7uD//9YLv//WC7//1gu//9YLv//u4P//8SL///Ei///xIv//6t1//9YLv//bkH//8SL///E
+        i///tH3//1gu//9mOf//xIv//8SL///Ei///toD//5hk//9YLv//WC7//4dX//+xe///xIv//8SL///E
+        i///XTH//1gu//++hf//u4P//1gu//9YLv//WC7//1gu//+7g///xIv//8SL///Ei///q3X//1gu//9u
+        Qf//xIv//8SL//+4gf//WC7//14z///Div//xIv//7V+//9ZL///WC7//1gu//9YLv//WC7//1gu//+g
+        bP//xIv//76G//9ZL///WS///8GJ//+7g///WC7//1gu//9YLv//WC7//7uD///Ei///xIv//8SL//+r
+        df//WC7//25B///Ei///xIv//8OK//9iN///WC7//55q///Ei///vob//3ZI//93Sf//nWr//6p0//97
+        TP//cUP//7J8///Ei///lWL//1gu//9sQP//xIv//7uD//9YLv//WC7//1gu//9YLv//u4P//8SL///E
+        i///xIv//6t1//9YLv//bkH//8SL///Ei///xIv//5Rh//9YLv//WzD//4lX//+kcP//wor//8SL///E
+        i///xIv//8SL///BiP//oW3//4RU//9ZL///WC7//59q///Ei///u4P//1gu//9YLv//WC7//1gu//+7
+        g///xIv//8SL///Ei///sXr//1gu//9pPP//xIv//8SL///Ei///w4r//4NU//9YLv//WC7//1gu//+X
+        Zf//xIv//8SL///Ei///xIz//pBg//9YLv//WC7//1kv//6QYv/8yZX//ceR//+7hP//WC7//1gu//9Y
+        Lv//WC7/+sSV//zKl//+xpD//8SL///Cif//XzP//1gu//+OXP//tH3//8SL///Ei///xIv//6p0//+E
+        VP//e0z//7N9///EjP/9yJL/+82b//nQof/6uIr//X5S//yMYP/6uIr/+dCi//nQov/50KL/+sWX//9Y
+        Lv//WC7//1gu//9YLv/6xpj/+dCi//nQov/5z6H/+8yb//2fb///WS///1gu//9ZL///sHr//8SL///E
+        i///xIv//saP//3Ik//8y5j/+c+g//nQov/50KL/+dCi//nQov/50KL/+dCi//nQov/50KL/+dCi//nQ
+        ov/6xpj//1gu//9YLv//WC7//1gu//rGmP/50KL/+dCi//nQov/50KL/+dCi//uxhP/9glb//XhO//nG
+        mf/5z6L/+dCi//nQov/50KL/+dCi//nQov/50KL/+dCi//nQov/50KL/+dCi//nQov/50KL/+dCi//nQ
+        ov/50KL/+dCi//rGmP//WC7//1gu//9YLv//WC7/+saY//nQov/50KL/+dCi//nQov/50KL/+dCi//nQ
+        ov/50KL/+dCi//nQov/50KL/+dCi//nQov/50KL/+dCi//nQov/50KL/+dCi//nQov/50KL/+dCi//nQ
+        ov/50KL/+dCi//nQov/50KL/+saY//9YLv//WC7//1gu//9YLv/6xpj/+dCi//nQov/50KL/+dCi//nQ
+        ov/50KL/+dCi//nQov/50KL/+dCi//nQov/50KL/+dCi//nQov/50KL/+dCi//nQov/50KL/+dCi//nQ
+        ov/50KL/+dCi//nQov/50KL/+dCi//nQov/6xpj//1gu//9YLv//WC7//1gu//rGmP/50KL/+dCi//nQ
+        ov/50KL/+dCi//nQov/50KL/+dCi//nQov/50KL/+dCi//nQov/50KL/+dCi//nQov/50KL/+dCi//nQ
+        ov/50KL/+dCi//nQov/50KL/+dCi//nQov/50KL/+dCi//rGmP//WC7//1gu//9YLv//WC7/+saY//nQ
+        ov/50KL/+dCi//nQov/50KL/+dCi//nQov/50KL/+dCi//nQov/50KL/+dCi//nQov/50KL/+dCi//nQ
+        ov/50KL/+dCi//nQov/50KL/+dCi//nQov/50KL/+dCi//nQov/50KL/+saY//9YLv//WC7//1gu//9Y
+        Lv/6v5H/+cia//nImv/5yJr/+cia//nImv/5yJr/+cia//nImv/5yJr/+cia//nImv/5yJr/+cia//nI
+        mv/5yJr/+cia//nImv/5yJr/+cia//nImv/5yJr/+cia//nImv/5yJr/+cia//nImv/6v5H//1gu//9Y
+        Lv//WC7//1gu//9YLv//WC7//1gu//9YLv//WC7//1gu//9YLv//WC7//1gu//9YLv//WC7//1gu//9Y
+        Lv//WC7//1gu//9YLv//WC7//1gu//9YLv//WC7//1gu//9YLv//WC7//1gu//9YLv//WC7//1gu//9Y
+        Lv//WC7//1gu//5wRO//WC7//1gu//9YLv//WC7//1gu//9YLv//WC7//1gu//9YLv//WC7//1gu//9Y
+        Lv//WC7//1gu//9YLv//WC7//1gu//9YLv//WC7//1gu//9YLv//WC7//1gu//9YLv//WC7//1gu//9Y
+        Lv//WC7//1gu//9YLv/+ckbuAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB7InN0YXR1cyI6MCwibXNnIjoiRXJyb3IiLCJyZWRpcmVj
+        dCI6IiJ9
+</value>
+  </data>
+</root>
